@@ -1,0 +1,16 @@
+{
+  "name": "smart-behavior-logger-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm start --workspace=backend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "workspaces": [
+    "apps/*"
+  ]
+}
